@@ -1,7 +1,7 @@
-# Project Heart
+# Project Heart Disease Prediction system
 
 Heart Disease Prediction System: an ML app that estimates the likelihood of heart
-disease from patient health information (not a medical diagnosis).
+disease from patient health information (not a medical diagnosis) and present in a web application.
 
 ## Folder layout
 
@@ -23,4 +23,4 @@ As the project grows, these folders will be added when needed:
   both are kept, and the new one gets a date suffix (for example `dataLoadingEDA_HS_2026-12-01.ipynb`).
 - Update the table above whenever a file is added.
 
-_Last updated: 1 December 2026_
+
